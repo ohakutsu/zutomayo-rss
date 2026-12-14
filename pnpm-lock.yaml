@@ -15,7 +15,7 @@ importers:
         specifier: ^5.2.1
         version: 5.2.1
       jsdom:
-        specifier: ^31.1.0
+        specifier: ^31.2.0
         version: 31.3.0
       node-fetch:
         specifier: ^3.3.2
