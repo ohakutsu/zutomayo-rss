@@ -1,21 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended",
-    ":automergeAll",
-    ":prHourlyLimit4",
-    ":timezone(Asia/Tokyo)",
-    ":label(dependencies)",
-    "security:minimumReleaseAgeNpm"
-  ],
-  "rangeStrategy": "bump",
-  "packageRules": [
-    {
-      "groupName": "github pages",
-      "matchPackageNames": [
-        "actions/deploy-pages",
-        "actions/upload-pages-artifact"
-      ]
-    }
-  ]
+  "extends": ["github>ohakutsu/renovate-config"]
 }
